@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Anas Rizwan
 - 👀 I’m interested in Reading Novels
-- 🌱 I’m currently learning Javascript
+- 🌱 I’m currently learning React Native
 - 📫 How to reach me anasrizz@proton.me
 - 😄 Pronouns: He/Him
 

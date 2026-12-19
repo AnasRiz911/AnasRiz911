@@ -48,10 +48,10 @@ Android and web developer from India. I like clean, expressive interfaces, small
   <img src="https://streak-stats.demolab.com?user=AnasRiz911&theme=radical&hide_border=true" alt="Contribution streak">
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnasRiz911&theme=react-dark&hide_border=true" alt="Contribution graph">
+  <img src="https://ghchart.rshah.org/2EE6C5/AnasRiz911" alt="Contribution calendar" width="90%">
 </p>
 
-*Private repositories are counted in the totals only if GitHub's "Include private contributions" setting is on.*
+*The calendar shows public activity only. Private repositories are counted in the stats cards only if GitHub's "Include private contributions" setting is on.*
 
 ## 📫 Say hello
 - Email: [anasrizz@proton.me](mailto:anasrizz@proton.me)
